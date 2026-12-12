@@ -28,6 +28,7 @@
   <link rel="canonical" href="https://ankit.tracernest.info/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script type="module" src="navigation.js"></script>
   <title>Ankit Kumar Khandelwal | Backend Engineer &amp; Project Lead</title>
   <script type="application/ld+json">
     {
@@ -75,27 +76,26 @@
   <script type="module" src="social-links.js"></script>
 </head>
 <body class="homepage" id="top">
-  <!-- React Icons Heroicons 2 outlines. See assets/heroicons-license.txt. -->
-  <svg class="arrow-symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
-    <symbol id="arrow-up-right" viewBox="0 0 24 24">
-      <path d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"/>
-    </symbol>
-    <symbol id="arrow-down" viewBox="0 0 24 24">
-      <path d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"/>
-    </symbol>
-  </svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#journey">Experience</a>
-        <a href="#recognition">Awards</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+      <a class="brand" href="./" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="work.html">Work</a>
+          <a href="journey.html">Journey</a>
+          <a href="./#journey">Experience</a>
+          <a href="./#recognition">Awards</a>
+          <a href="./#skills">Skills</a>
+          <a href="./#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="resume.html">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
       </nav>
-      <a class="header-resume" href="resume.html">Resume <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
     </div>
   </header>
 
@@ -109,11 +109,11 @@
           <li>Udaipur, India</li><li>Node.js</li><li>TypeScript</li><li>SQL</li>
         </ul>
         <div class="actions hero-actions">
-          <a class="button primary contact-cta" href="mailto:ankitkhandelwal0003@gmail.com?subject=Backend%20engineering%20opportunity">Contact me <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
-          <a class="button secondary" href="resume.html">View resume <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+          <a class="button primary contact-cta" href="mailto:ankitkhandelwal0003@gmail.com?subject=Backend%20engineering%20opportunity">Contact me <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
+          <a class="button secondary" href="resume.html">View resume <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
         </div>
         <div class="hero-links">
-          <a href="#work">Explore my work <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-down"/></svg></a>
+          <a href="#work">Explore my work <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-down"/></svg></a>
         </div>
       </div>
       <figure class="visual" aria-label="Abstract network of connected points">
@@ -127,10 +127,10 @@
       </figure>
     </section>
 
-    <section class="shell page-section" id="work" aria-labelledby="work-title">
+    <section class="shell page-section" id="work" tabindex="-1" aria-labelledby="work-title">
       <header class="section-heading">
         <h2 id="work-title">Selected work</h2>
-        <a class="button secondary" href="work.html">Browse all projects <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+        <a class="button secondary" href="work.html">Browse all projects <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
       </header>
 
       <section class="work-group" aria-labelledby="open-source-title">
@@ -141,7 +141,7 @@
             <h4>TracerNest</h4>
             <p>I created and maintain TracerNest, a Node.js observability toolkit with a self-hosted dashboard for logs, traces, and health metrics. The dashboard supports role-based access and encrypted storage. Integrations let Laravel, Python, and Go services send logs to the same dashboard.</p>
             <ul class="tags" aria-label="TracerNest technologies"><li>Node.js</li><li>TypeScript</li><li>SQLite</li><li>MySQL</li></ul>
-            <div class="project-links"><a href="https://tracernest.info/">Visit TracerNest <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a><a href="https://github.com/ankit-kumar-khandelwal/tracernest-logger">Source code <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a><a href="https://www.npmjs.com/package/tracernest-logger">npm <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></div>
+            <div class="project-links"><a href="https://tracernest.info/">Visit TracerNest <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a><a href="https://github.com/ankit-kumar-khandelwal/tracernest-logger">Source code <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a><a href="https://www.npmjs.com/package/tracernest-logger">npm <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></div>
           </div>
           <div class="featured-art">
             <picture>
@@ -152,7 +152,7 @@
           <section class="project-metrics" aria-labelledby="progress-title">
             <div class="progress-header">
               <h5 id="progress-title">TracerNest adoption</h5>
-              <a class="text-link" href="https://tracernest.info/stats/">Source and history <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+              <a class="text-link" href="https://tracernest.info/stats/">Source and history <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
             </div>
             <dl class="metrics">
               <div>
@@ -179,7 +179,7 @@
             <h4>DocuCraft Studio</h4>
             <p>I built DocuCraft Studio to keep project documentation and API testing in the same workflow. Teams can organize work by project phase, generate documentation for APIs and database schemas, and export reports.</p>
             <ul class="tags" aria-label="DocuCraft features"><li>API regression</li><li>Organization workspaces</li><li>Markdown and HTML export</li></ul>
-            <a class="text-link" href="work.html#developer-tools">See developer tools <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+            <a class="text-link" href="work.html#developer-tools">See developer tools <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
           </div>
           <div class="featured-art tool-art">
             <a href="assets/docucraft-studio.png" aria-label="View the full DocuCraft Studio screenshot">
@@ -191,28 +191,28 @@
           </div>
         </article>
         <div class="project-grid">
-          <article class="project"><p class="eyebrow">Developer tooling / Chrome</p><h4>API Tester Extension</h4><p>Built a lightweight API client for sending requests and inspecting responses directly in Chrome.</p><a class="text-link" href="work.html#api-tester">Extension details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></article>
-          <article class="project"><p class="eyebrow">Performance engineering</p><h4>TracerNest Benchmark Suite</h4><p>Built reproducible Node.js workloads for measuring logging throughput, HTTP overhead, and runtime resource use.</p><a class="text-link" href="https://tracernest.info/benchmarks.html">Benchmark methodology <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></article>
+          <article class="project"><p class="eyebrow">Developer tooling / Chrome</p><h4>API Tester Extension</h4><p>Built a lightweight API client for sending requests and inspecting responses directly in Chrome.</p><a class="text-link" href="work.html#api-tester">Extension details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></article>
+          <article class="project"><p class="eyebrow">Performance engineering</p><h4>TracerNest Benchmark Suite</h4><p>Built reproducible Node.js workloads for measuring logging throughput, HTTP overhead, and runtime resource use.</p><a class="text-link" href="https://tracernest.info/benchmarks.html">Benchmark methodology <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></article>
         </div>
       </section>
 
       <section class="work-group" aria-labelledby="client-work-title">
         <h3 id="client-work-title">Client platforms</h3>
         <div class="project-grid">
-          <article class="project"><p class="eyebrow">Backend lead</p><h4>Child Care Platform</h4><p>Led the backend rebuild for a Gulf-region service, covering bookings, contracts, variable pricing, and payment processing.</p><a class="text-link" href="work.html#child-care">Engineering details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></article>
-          <article class="project"><p class="eyebrow">Social platform / Backend delivery</p><h4>Sindhi Community Social Platform</h4><p>Built backend services for member profiles, connections, content sharing, and permissions for a social platform serving the Sindhi community.</p><a class="text-link" href="work.html#community">Engineering details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></article>
-          <article class="project"><p class="eyebrow">Education / Assessment</p><h4>AI Based Learning Platform</h4><p>Built automated answer-sheet evaluation and live exam dashboards for educators.</p><a class="text-link" href="work.html#ai-learning">Platform details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></article>
-          <article class="project"><p class="eyebrow">Developer portal / CRM</p><h4>Regrip India</h4><p>Consolidated API documentation for Tyrebook, ERP, and internal services. Built CRM onboarding and used Redis TTL for live sales activity tracking.</p><a class="text-link" href="work.html#regrip">Engineering details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a></article>
+          <article class="project"><p class="eyebrow">Backend lead</p><h4>Child Care Platform</h4><p>Led the backend rebuild for a Gulf-region service, covering bookings, contracts, variable pricing, and payment processing.</p><a class="text-link" href="work.html#child-care">Engineering details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></article>
+          <article class="project"><p class="eyebrow">Social platform / Backend delivery</p><h4>Sindhi Community Social Platform</h4><p>Built backend services for member profiles, connections, content sharing, and permissions for a social platform serving the Sindhi community.</p><a class="text-link" href="work.html#community">Engineering details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></article>
+          <article class="project"><p class="eyebrow">Education / Assessment</p><h4>AI Based Learning Platform</h4><p>Built automated answer-sheet evaluation and live exam dashboards for educators.</p><a class="text-link" href="work.html#ai-learning">Platform details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></article>
+          <article class="project"><p class="eyebrow">Developer portal / CRM</p><h4>Regrip India</h4><p>Consolidated API documentation for Tyrebook, ERP, and internal services. Built CRM onboarding and used Redis TTL for live sales activity tracking.</p><a class="text-link" href="work.html#regrip">Engineering details <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></article>
         </div>
       </section>
     </section>
 
-    <section class="page-section experience-band" id="journey" aria-labelledby="journey-title">
+    <section class="page-section experience-band" id="journey" tabindex="-1" aria-labelledby="journey-title">
       <div class="shell experience-content">
         <header class="section-heading">
           <h2 id="journey-title">Experience</h2>
           <p>I started by building full-stack applications and moved into backend project ownership, from requirements and schema design to production support.</p>
-          <a class="text-link" href="journey.html">Read the full journey <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+          <a class="text-link" href="journey.html">Read the full journey <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
         </header>
         <ol class="timeline">
           <li><p class="eyebrow">Feb 2026 – Present</p><h3>Software Development Engineer I</h3><p class="company">WEBaniX Solutions</p><p>Lead backend delivery for client platforms, from scoping and schema changes to production releases. Build payment, authorization, and notification workflows.</p></li>
@@ -223,10 +223,10 @@
       </div>
     </section>
 
-    <section class="shell page-section home-recognition" id="recognition" aria-labelledby="recognition-title">
+    <section class="shell page-section home-recognition" id="recognition" tabindex="-1" aria-labelledby="recognition-title">
       <header class="section-heading">
         <h2 id="recognition-title">Awards &amp; recognition</h2>
-        <a class="text-link" href="journey.html#recognition">View on the Journey page <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+        <a class="text-link" href="journey.html#recognition">View on the Journey page <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
       </header>
       <ul class="award-grid" role="list">
         <li class="award-card award-featured">
@@ -252,7 +252,7 @@
       </ul>
     </section>
 
-    <section class="shell page-section" id="skills" aria-labelledby="skills-title">
+    <section class="shell page-section" id="skills" tabindex="-1" aria-labelledby="skills-title">
       <header class="section-heading">
         <h2 id="skills-title">Engineering skills</h2>
       </header>
@@ -264,17 +264,17 @@
       </dl>
     </section>
 
-    <section class="contact page-section" id="contact" aria-labelledby="contact-title">
+    <section class="contact page-section" id="contact" tabindex="-1" aria-labelledby="contact-title">
       <div class="shell contact-inner">
         <div><p class="eyebrow"><span class="signal"></span> Udaipur, India</p><h2 id="contact-title">Let’s talk<span>.</span></h2><p>Get in touch about backend engineering roles, developer tooling, or open-source collaboration.</p></div>
         <div class="contact-links">
-          <a class="button primary contact-cta" href="mailto:ankitkhandelwal0003@gmail.com">Contact me <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
-          <a href="https://github.com/ankit-kumar-khandelwal">GitHub <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
-          <a href="https://in.linkedin.com/in/ankit-khandelwal-3068a9194">LinkedIn <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="#arrow-up-right"/></svg></a>
+          <a class="button primary contact-cta" href="mailto:ankitkhandelwal0003@gmail.com">Contact me <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
+          <a href="https://github.com/ankit-kumar-khandelwal">GitHub <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
+          <a href="https://in.linkedin.com/in/ankit-khandelwal-3068a9194">LinkedIn <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
         </div>
       </div>
     </section>
   </main>
-  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><a href="#top">Back to top <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up"/></svg></a></footer>
 </body>
 </html>

@@ -27,6 +27,7 @@
   <link rel="canonical" href="https://ankit.tracernest.info/resume.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script type="module" src="navigation.js"></script>
   <title>Backend Engineer Résumé | Ankit Kumar Khandelwal</title>
   <script type="application/ld+json">
     {
@@ -43,10 +44,27 @@
 </head>
 <body class="resume-page">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead"><div class="shell header-inner">
-    <a class="brand" href="./" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
-    <nav class="nav" aria-label="Main navigation"><a href="work.html">Work</a><a href="journey.html">Journey</a><a href="./#contact">Contact</a></nav>
-  </div></header>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="work.html">Work</a>
+          <a href="journey.html">Journey</a>
+          <a href="./#journey">Experience</a>
+          <a href="./#recognition">Awards</a>
+          <a href="./#skills">Skills</a>
+          <a href="./#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="resume.html" aria-current="page">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
   <main class="shell writing resume" id="main">
     <header class="resume-intro">
       <p class="eyebrow">Backend Engineer / Project Lead</p>
@@ -59,7 +77,7 @@
         <li><a href="https://github.com/ankit-kumar-khandelwal">GitHub</a></li>
       </ul>
       <div class="actions">
-        <a class="button primary" href="assets/ankit-kumar-khandelwal-resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+        <a class="button primary" href="assets/ankit-kumar-khandelwal-resume.pdf" download>Download PDF <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-down"/></svg></a>
         <button class="button secondary" type="button" id="print-resume" hidden>Print / Save as PDF</button>
       </div>
     </header>
@@ -96,7 +114,7 @@
     </section>
 
     <section aria-labelledby="resume-projects">
-      <div class="resume-section-head"><h2 id="resume-projects">Selected projects</h2><a class="text-link resume-screen-link" href="work.html">Full project index ↗</a></div>
+      <div class="resume-section-head"><h2 id="resume-projects">Selected projects</h2><a class="text-link resume-screen-link" href="work.html">Full project index <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></div>
       <dl class="resume-projects">
         <div><dt><a href="https://tracernest.info/">TracerNest</a></dt><dd>Created a self-hosted observability toolkit with an embedded dashboard, encrypted log storage, access controls, and a reproducible benchmark suite.</dd></div>
         <div><dt>DocuCraft Studio</dt><dd>Built project and API documentation exports, regression testing, and shared team workspaces.</dd></div>
@@ -120,6 +138,6 @@
       <p>Delivery Excellence Award, WEBaniX Solutions · Certificate of Appreciation, Regrip Aadharshila 2025 · CTAE Case Study Competition winner · INAE Youth Conclave semifinalist</p>
     </section>
   </main>
-  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><a href="./">Portfolio ↗</a></footer>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><a href="./">Portfolio <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="assets/arrows.svg#arrow-up-right"/></svg></a></footer>
 </body>
 </html>

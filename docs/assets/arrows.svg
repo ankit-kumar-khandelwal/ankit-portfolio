@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- React Icons Heroicons 2 outlines. See heroicons-license.txt. -->
+  <symbol id="arrow-up-right" viewBox="0 0 24 24">
+    <path d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25"/>
+  </symbol>
+  <symbol id="arrow-down" viewBox="0 0 24 24">
+    <path d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"/>
+  </symbol>
+  <symbol id="arrow-up" viewBox="0 0 24 24">
+    <path d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"/>
+  </symbol>
+</svg>
