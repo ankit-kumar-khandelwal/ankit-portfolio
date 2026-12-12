@@ -8,7 +8,7 @@ DocuCraft Studio brings project documentation, API regression testing, and organ
 
 ## TracerNest
 
-TracerNest is a self-hosted observability and operations dashboard for Node.js and Laravel. The Node.js logger has zero runtime dependencies and can mount its dashboard on an application's existing server. It brings logs, HTTP traces, health diagnostics, encrypted SQLite or MySQL storage, and role-based access into one place. The project materials also include Python and Go integrations, technical articles, and setup documentation. [Project website](https://tracernest.info/) · [Source code](https://github.com/ankit-kumar-khandelwal/tracernest-logger) · [npm package](https://www.npmjs.com/package/tracernest-logger)
+TracerNest is a Node.js observability toolkit with a self-hosted operations dashboard. The logger has zero runtime dependencies and can mount its dashboard on an application's existing server. It brings logs, HTTP traces, health diagnostics, encrypted SQLite or MySQL storage, and role-based access into one place. Laravel, Python, and Go integrations can send logs to the dashboard. The project also includes technical articles and setup documentation. [Project website](https://tracernest.info/) · [Source code](https://github.com/ankit-kumar-khandelwal/tracernest-logger) · [npm package](https://www.npmjs.com/package/tracernest-logger)
 
 ## TracerNest Benchmark
 
