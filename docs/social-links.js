@@ -1,9 +1,16 @@
 const storageKey = 'portfolio-social-links-closed';
 const dock = document.createElement('aside');
 dock.className = 'social-dock';
-dock.setAttribute('aria-label', 'Profile shortcuts');
+dock.setAttribute('aria-label', 'Contact and profile shortcuts');
 dock.innerHTML = `
   <div class="social-dock-bar" id="portfolio-social-links">
+    <a class="social-dock-contact" href="mailto:ankitkhandelwal0003@gmail.com?subject=Backend%20engineering%20opportunity">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="m3 7 9 6 9-6"/>
+      </svg>
+      <span>Contact me</span>
+    </a>
     <nav aria-label="Profile and project links">
       <a class="social-dock-linkedin" href="https://in.linkedin.com/in/ankit-khandelwal-3068a9194" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -26,7 +33,7 @@ dock.innerHTML = `
         <span>TracerNest</span>
       </a>
     </nav>
-    <button class="social-dock-close" type="button" aria-label="Close profile links" aria-controls="portfolio-social-links">
+    <button class="social-dock-close" type="button" aria-label="Hide contact and profile shortcuts" aria-controls="portfolio-social-links">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 7 10 10M17 7 7 17"/></svg>
     </button>
   </div>
