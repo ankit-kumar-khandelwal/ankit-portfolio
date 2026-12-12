@@ -23,18 +23,25 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
+        id: pages
+      - name: Set public site URL
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          test -n "$PAGES_BASE_URL"
+          sed -i "s#https://ankit\.tracernest\.info/#${PAGES_BASE_URL%/}/#g" docs/*.html docs/robots.txt docs/sitemap.xml
       - name: Bundle Three.js
         run: |
           npm pack three@0.170.0 --pack-destination "$RUNNER_TEMP"
           tar -xzf "$RUNNER_TEMP/three-0.170.0.tgz" -C "$RUNNER_TEMP" package/build package/LICENSE
-          mkdir -p site/vendor
-          cp "$RUNNER_TEMP/package/build/three.module.js" "$RUNNER_TEMP/package/LICENSE" site/vendor/
+          mkdir -p docs/vendor
+          cp "$RUNNER_TEMP/package/build/three.module.js" "$RUNNER_TEMP/package/LICENSE" docs/vendor/
           if test -f "$RUNNER_TEMP/package/build/three.core.js"; then
-            cp "$RUNNER_TEMP/package/build/three.core.js" site/vendor/
+            cp "$RUNNER_TEMP/package/build/three.core.js" docs/vendor/
           fi
-          sed -i 's#https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js#./vendor/three.module.js#' site/index.html
+          sed -i 's#https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js#./vendor/three.module.js#' docs/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: docs
       - uses: actions/deploy-pages@v4
         id: deploy
