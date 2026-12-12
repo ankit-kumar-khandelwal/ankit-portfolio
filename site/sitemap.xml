@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ankit.tracernest.info/</loc>
+    <image:image><image:loc>https://ankit.tracernest.info/assets/tracernest-dashboard.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ankit.tracernest.info/work.html</loc>
+    <image:image><image:loc>https://ankit.tracernest.info/assets/docucraft-studio.webp</image:loc></image:image>
+    <image:image><image:loc>https://ankit.tracernest.info/assets/api-tester-extension.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://ankit.tracernest.info/journey.html</loc></url>
+  <url><loc>https://ankit.tracernest.info/resume.html</loc></url>
+</urlset>
