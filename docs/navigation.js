@@ -29,9 +29,9 @@ navigation.addEventListener('click', event => {
   setOpen(false);
 });
 
-header.addEventListener('focusout', event => {
-  if (isOpen() && !header.contains(event.relatedTarget)) setOpen(false);
-  if (engineering.open && !engineering.contains(event.relatedTarget)) engineering.open = false;
+document.addEventListener('focusin', event => {
+  if (isOpen() && !header.contains(event.target)) setOpen(false);
+  if (engineering.open && !engineering.contains(event.target)) engineering.open = false;
 });
 
 document.addEventListener('pointerdown', event => {
