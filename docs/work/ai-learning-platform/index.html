@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Based Learning Platform · Ankit Kumar Khandelwal</title>
+  <meta name="description" content="Automated optical mark recognition and live exam reporting.">
+  <link rel="canonical" href="https://ankit.tracernest.info/work/ai-learning-platform/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="module" src="../../navigation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="../../" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="../../assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="../../assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="../../">Home</a>
+          <a href="../../work.html" aria-current="location">Work</a>
+          <a href="../../journey.html">Journey</a>
+          <details class="nav-engineering">
+            <summary>Engineering</summary>
+            <div class="nav-dropdown">
+              <a href="../../case-studies.html">Case Studies</a>
+              <a href="../../system-design.html">System Design</a>
+              <a href="../../blog.html">Blog</a>
+            </div>
+          </details>
+          <a href="../../open-source.html">Open Source</a>
+          <a href="../../#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="../../resume.html">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="../../assets/arrows.svg#arrow-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell engineering-page" id="main">
+    <p class="eyebrow"><span class="rule"></span> Selected work</p>
+    <h1>AI Based Learning Platform<span>.</span></h1>
+    <p class="hero-intro">Automated optical mark recognition and live exam reporting.</p>
+    <div class="actions"><a class="button secondary" href="../../work.html">All projects</a> <a class="button secondary" href="../../case-studies.html">Engineering case studies</a></div>
+    <div class="tool-grid">
+      <section><h2>Problem statement</h2><p>Turn marked answer sheets into scores and make exam results available through a live dashboard.</p></section>
+      <section><h2>Responsibilities</h2><p>I was the sole backend developer and built the optical mark recognition and exam dashboard workflows.</p></section>
+      <section><h2>System architecture</h2><p>Anonymized model: answer sheet submission → mark recognition → answer key comparison → stored result → live exam dashboard.</p></section>
+      <section><h2>Technology stack</h2><p>AI-assisted optical mark recognition, backend APIs, and live dashboard updates are documented in the project record.</p></section>
+      <section><h2>Database design</h2><p>Illustrative entities: exams, versioned answer keys, submissions, detected responses, and results. Store the key version with each score to make grading reproducible.</p></section>
+      <section><h2>Technical challenges</h2><p>Interpret marks consistently and keep recognized answers traceable to a specific submission and answer key.</p></section>
+      <section><h2>Engineering decisions</h2><p>Separate recognition, scoring, and publication so scoring can be reviewed without reprocessing every sheet.</p></section>
+      <section><h2>Security measures</h2><p>The design example scopes submissions and results to authorized exam users and limits access to original answer-sheet images.</p></section>
+      <section><h2>Measurable outcomes</h2><p>100% recognition accuracy in reported testing. Sample size and production accuracy are unpublished.</p></section>
+    </div>
+
+  </main>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><div class="footer-links"><a class="footer-link" href="../../activity.html">GitHub Activity</a> <a class="footer-link" href="../../recommendations.html">Recommendations</a> <a class="footer-link" href="../../api.html">Public API</a> <a class="footer-link" href="../../uses.html">Uses</a></div></footer>
+</body>
+</html>

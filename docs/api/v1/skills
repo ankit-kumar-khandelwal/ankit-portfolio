@@ -1,0 +1,43 @@
+{
+  "version": "1",
+  "data": {
+    "backend": [
+      "Node.js",
+      "TypeScript",
+      "Express",
+      "REST",
+      "SQL"
+    ],
+    "data": [
+      "MySQL",
+      "PostgreSQL",
+      "SQLite",
+      "SQL Server",
+      "MongoDB",
+      "Redis",
+      "Sequelize"
+    ],
+    "architecture": [
+      "System design",
+      "RBAC",
+      "JWT",
+      "OAuth 2.0",
+      "OTP"
+    ],
+    "integrations": [
+      "Stripe",
+      "Cashfree",
+      "PayU",
+      "Firebase",
+      "Socket.IO",
+      "AWS"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Postman",
+      "Jest",
+      "Nginx"
+    ]
+  }
+}

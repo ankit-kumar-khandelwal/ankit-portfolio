@@ -1,6 +1,6 @@
 # Ankit Kumar Khandelwal · Portfolio
 
-This static portfolio includes a Three.js trace visualization, a project index sourced from GitHub and LinkedIn, a career timeline, a detailed journey page, and a print-ready résumé. The homepage reads TracerNest’s published adoption data and displays a dated snapshot when the feed is unavailable.
+This portfolio includes a Three.js visualization, detailed project views, case studies, an architecture explorer, public JSON endpoints, and a print-ready résumé. The open-source dashboard tracks TracerNest adoption, contributors, and releases. The GitHub Activity page shows recent public events.
 
 ## Preview
 
@@ -11,6 +11,19 @@ python -m http.server 4173 --bind 127.0.0.1 --directory docs
 ```
 
 Open [localhost:4173](http://localhost:4173/). Local previews load Three.js 0.170.0 from jsDelivr. A Canvas renderer animates the same network when the library or WebGL is unavailable. Both renderers respect reduced-motion preferences and the pause control.
+
+### Live TracerNest demo
+
+Use Node.js 22.5 or newer to preview the site with a real TracerNest backend.
+
+```sh
+npm ci --ignore-scripts
+npm start
+```
+
+Open `http://localhost:4173/api.html` to send a synthetic request. The service records a TracerNest log and returns the current request's status, latency, and log entry. Using the static preview shows labeled sample traces. The Node service also sets the JSON content type for the six portfolio data routes.
+
+For public live traces, deploy the supplied Dockerfile to a Node or container host. Set `PORTFOLIO_ORIGIN` on the service to the public site's origin and set the repository Actions variable `PORTFOLIO_DEMO_ORIGIN` to the service's HTTPS origin. Run the Pages workflow to update the browser config. The container listens on port 4173 by default and honors `PORT`. Set `TRACERNEST_MASTER_KEY` if preserving the tracer's local storage across restarts.
 
 ## Publish
 
@@ -31,7 +44,7 @@ ankit-portfolio/
 2. Open **Settings → Pages** on GitHub and select **GitHub Actions** as the source under **Build and deployment**.
 3. Open **Actions → Publish portfolio** and choose **Run workflow** on `main` for the first deployment. Later pushes to `main` publish automatically. Find the deployed URL under **Settings → Pages**. [GitHub Pages publishing setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-The workflow publishes `docs/`, bundles Three.js, and updates the site metadata and sitemap to match the configured Pages URL. For this repository, the default project URL is `https://ankit-kumar-khandelwal.github.io/ankit-portfolio/`.
+The workflow publishes `docs/`, bundles Three.js, and updates site metadata and the sitemap to match the configured Pages URL. It also runs daily to refresh TracerNest and GitHub data. Snapshots retain their source dates, and the workflow reuses saved values when a source fails. To refresh locally, run `npm run refresh-stats`. For this repository, the default project URL is `https://ankit-kumar-khandelwal.github.io/ankit-portfolio/`.
 
 To use `ankit.tracernest.info`, add it under **Settings → Pages → Custom domain** and create a DNS CNAME record for `ankit` pointing to `ankit-kumar-khandelwal.github.io`. Enable **Enforce HTTPS** when it becomes available and rerun the workflow to update the published URLs. [GitHub Pages custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 

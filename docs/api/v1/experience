@@ -1,0 +1,29 @@
+{
+  "version": "1",
+  "data": [
+    {
+      "employer": "WEBaniX Solutions",
+      "role": "Software Development Engineer I",
+      "start": "2026-02",
+      "end": null
+    },
+    {
+      "employer": "Regrip India Private Limited",
+      "role": "Junior Developer",
+      "start": "2025-07",
+      "end": "2025-12"
+    },
+    {
+      "employer": "WEBaniX Solutions",
+      "role": "Backend Developer Intern",
+      "start": "2025-03",
+      "end": "2025-07"
+    },
+    {
+      "employer": "Creative Upaay",
+      "role": "Full Stack Developer Intern",
+      "start": "2024-06",
+      "end": "2024-08"
+    }
+  ]
+}

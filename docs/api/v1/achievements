@@ -1,0 +1,39 @@
+{
+  "version": "1",
+  "data": [
+    {
+      "metric": "Production systems",
+      "value": "15+",
+      "source": "Portfolio owner"
+    },
+    {
+      "metric": "Professional experience",
+      "value": "1.5+ years",
+      "source": "Portfolio owner"
+    },
+    {
+      "metric": "Records migrated",
+      "value": "10M+",
+      "source": "Portfolio owner",
+      "scope": "Portfolio-wide reported figure"
+    },
+    {
+      "metric": "Monthly transaction value supported",
+      "value": "AED 2M+",
+      "source": "Portfolio owner",
+      "scope": "Portfolio-wide reported figure"
+    },
+    {
+      "metric": "OMR processing accuracy",
+      "value": "100%",
+      "source": "Reported testing"
+    },
+    {
+      "metric": "Cumulative TracerNest npm downloads",
+      "value": 10998,
+      "through": "2026-12-15",
+      "source": "TracerNest public npm downloads snapshot",
+      "latest": "data/tracernest.json"
+    }
+  ]
+}

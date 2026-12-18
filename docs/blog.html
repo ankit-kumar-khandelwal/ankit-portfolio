@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technical Blog · Ankit Kumar Khandelwal</title>
+  <meta name="description" content="Engineering notes on database performance, cache behavior, and reliable payments.">
+  <link rel="canonical" href="https://ankit.tracernest.info/blog.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./engineering.css">
+  <script type="module" src="./navigation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="./assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="./assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="./">Home</a>
+          <a href="./work.html">Work</a>
+          <a href="./journey.html">Journey</a>
+          <details class="nav-engineering">
+            <summary>Engineering</summary>
+            <div class="nav-dropdown">
+              <a href="./case-studies.html">Case Studies</a>
+              <a href="./system-design.html">System Design</a>
+              <a href="./blog.html" aria-current="page">Blog</a>
+            </div>
+          </details>
+          <a href="./open-source.html">Open Source</a>
+          <a href="./#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="./resume.html">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="./assets/arrows.svg#arrow-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell engineering-page engineering-hub" id="main">
+    <header class="engineering-intro">
+      <p class="eyebrow"><span class="rule"></span> Engineering</p>
+      <h1>Technical Blog<span>.</span></h1>
+      <p class="hero-intro">Engineering notes on database performance, cache behavior, and reliable payments.</p>
+    </header>
+    <nav class="engineering-nav" aria-label="Engineering pages">
+      <a href="case-studies.html">Case Studies</a>
+      <a href="system-design.html">System Design</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+    </nav>
+    <section class="engineering-grid blog-grid" aria-label="Engineering articles">
+      <article class="engineering-card blog-card" id="indexes">
+        <header class="card-header">
+          <p class="eyebrow">Database performance</p>
+          <h2>Measure the query before adding an index</h2>
+        </header>
+        <div class="blog-copy"><p>Start with the query shape and a representative data distribution. Compare logical reads, rows returned, and rows examined for the same parameters.</p><p>An index on <code>tenant_id</code>, <code>status</code>, and <code>created_at</code> can support equality filters followed by a time range. A report covering most of a tenant’s rows can still benefit from a scan. Measure inserts and updates too, since every extra index has a write cost.</p></div>
+        <footer class="card-footer"><a class="card-link" href="case-studies.html#query-optimization">Read the query optimization case study</a></footer>
+      </article>
+      <article class="engineering-card blog-card" id="ttl">
+        <header class="card-header">
+          <p class="eyebrow">Real-time systems</p>
+          <h2>Redis TTL is a presence signal</h2>
+        </header>
+        <div class="blog-copy"><p>A heartbeat can extend a key’s expiry while a session is active. Once the TTL elapses, consumers can treat that presence signal as missing.</p><p>Attendance decisions need durable history. Record the events used by the attendance rule, and account for cache eviction, disconnects, and delayed heartbeats before assigning business meaning to a missing key.</p></div>
+        <footer class="card-footer"><a class="card-link" href="case-studies.html#redis">Read the activity tracking case study</a></footer>
+      </article>
+      <article class="engineering-card blog-card" id="replay">
+        <header class="card-header">
+          <p class="eyebrow">Payment systems</p>
+          <h2>Design payment handlers for replay</h2>
+        </header>
+        <div class="blog-copy"><p>An event may arrive twice, arrive out of order, or arrive before the user returns from checkout. Use the provider’s event identifier to make duplicate processing safe.</p><p>Persist the event identifier and validated state transition together. Reconcile provider and internal records separately so operations can investigate delays or mismatches without modifying the payment history.</p></div>
+        <footer class="card-footer"><a class="card-link" href="system-design.html#payments">Explore the payment architecture</a></footer>
+      </article>
+    </section>
+    <aside class="blog-more"><a class="card-link" href="https://tracernest.info/blogs.html">More observability articles on TracerNest</a></aside>
+  </main>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><div class="footer-links"><a class="footer-link" href="./activity.html">GitHub Activity</a> <a class="footer-link" href="./recommendations.html">Recommendations</a> <a class="footer-link" href="./api.html">Public API</a> <a class="footer-link" href="./uses.html">Uses</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Case Studies · Ankit Kumar Khandelwal</title>
+  <meta name="description" content="Backend delivery across observability, payments, data migrations, and production operations. Client examples use anonymized models and synthetic data.">
+  <link rel="canonical" href="https://ankit.tracernest.info/case-studies.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./engineering.css">
+  <script type="module" src="./navigation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="./assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="./assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="./">Home</a>
+          <a href="./work.html">Work</a>
+          <a href="./journey.html">Journey</a>
+          <details class="nav-engineering">
+            <summary>Engineering</summary>
+            <div class="nav-dropdown">
+              <a href="./case-studies.html" aria-current="page">Case Studies</a>
+              <a href="./system-design.html">System Design</a>
+              <a href="./blog.html">Blog</a>
+            </div>
+          </details>
+          <a href="./open-source.html">Open Source</a>
+          <a href="./#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="./resume.html">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="./assets/arrows.svg#arrow-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell engineering-page engineering-hub" id="main">
+    <header class="engineering-intro">
+      <p class="eyebrow"><span class="rule"></span> Engineering</p>
+      <h1>Engineering Case Studies<span>.</span></h1>
+      <p class="hero-intro">Backend delivery across observability, payments, data migrations, and production operations. Client examples use anonymized models and synthetic data.</p>
+    </header>
+    <nav class="engineering-nav" aria-label="Engineering pages">
+      <a href="case-studies.html" aria-current="page">Case Studies</a>
+      <a href="system-design.html">System Design</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <section class="engineering-grid case-grid" aria-label="Case studies">
+      <article class="engineering-card case-card" id="tracernest">
+        <header class="card-header">
+          <p class="eyebrow">Open-source product engineering</p>
+          <h2>Building TracerNest Logger</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Service owners needed a way to inspect requests and logs without deploying a separate operations dashboard.</dd></div>
+          <div><dt>Approach</dt><dd>I built the logger, embedded dashboard, storage integrations, and benchmark tooling. Mounting the dashboard on the existing application server keeps adoption simple and makes access configuration part of deployment.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>The repository documents four runtime integrations. The open-source dashboard tracks package adoption and releases.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="work/tracernest/">Project details</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="query-optimization">
+        <header class="card-header">
+          <p class="eyebrow">Database performance</p>
+          <h2>Query optimization on millions of records</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Production API and query tuning formed part of my WEBaniX delivery work. The following walkthrough uses a synthetic multi-million-row table.</dd></div>
+          <div><dt>Approach</dt><dd>Compare estimated and actual row counts, test a composite index aligned with equality filters and sort order, then measure logical reads under a representative workload. Wider indexes add write and storage costs.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>The career record documents SQL tuning and API modernization at WEBaniX.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="blog.html#indexes">Read the query optimization note</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="migration">
+        <header class="card-header">
+          <p class="eyebrow">Data engineering</p>
+          <h2>Migrating legacy JSON to relational databases</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Legacy JSON records held relationships that mattered to bookings, contracts, and payment operations.</dd></div>
+          <div><dt>Approach</dt><dd>I led the migration. A representative design stages records, maps stable identifiers, validates keys and totals, and checkpoints batches before switching consumers over.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>The existing project record documents more than one million migrated records for this workstream.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="system-design.html#migration">Explore migration pipeline</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="payments">
+        <header class="card-header">
+          <p class="eyebrow">Financial system integration</p>
+          <h2>Designing reliable payment workflows</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Booking operations needed to reconcile Stripe, cash, payment links, and point-of-sale activity.</dd></div>
+          <div><dt>Approach</dt><dd>I owned payment APIs and status handling. The example records payment attempts separately, verifies gateway events, and applies each transition idempotently before reconciliation.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>The career record documents a supported production platform processing over AED 100,000 monthly.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="system-design.html#payments">Explore payment flow</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="omr">
+        <header class="card-header">
+          <p class="eyebrow">Automation and algorithms</p>
+          <h2>Implementing automated OMR evaluation</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Exam administrators needed to turn marked sheets into scores and expose results in a live dashboard.</dd></div>
+          <div><dt>Approach</dt><dd>I owned the backend. A representative pipeline separates image normalization, mark interpretation, key matching, review of ambiguous marks, and score publication.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>Reported testing measured 100% recognition accuracy. The public record does not provide the sample size.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="work/ai-learning-platform/">Project details</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="incident">
+        <header class="card-header">
+          <p class="eyebrow">Production troubleshooting</p>
+          <h2>Recovering data during a production incident</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>A data-loss incident impacted more than 200 users during my WEBaniX internship.</dd></div>
+          <div><dt>Approach</dt><dd>I built emergency recovery APIs and recovered data. The anonymized recovery checklist covers validating recoverable records, restoring in batches, and reconciling restored identifiers before reopening writes.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>The career record describes an eight-hour incident affecting more than 200 users.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="journey.html#production-title">Career record</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="rbac">
+        <header class="card-header">
+          <p class="eyebrow">Application security</p>
+          <h2>Building granular RBAC</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Different users needed distinct access to menus, modules, and actions across client applications.</dd></div>
+          <div><dt>Approach</dt><dd>I built reusable roles, privileges, modules, and permission logic. The example checks both the requested action and resource scope after authentication.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>Reusable authorization components supported multiple workflows, including community and organization features.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="system-design.html#authorization">Explore authorization flow</a></footer>
+      </article>
+      <article class="engineering-card case-card" id="redis">
+        <header class="card-header">
+          <p class="eyebrow">Real-time systems</p>
+          <h2>Implementing Redis-based activity tracking</h2>
+        </header>
+        <dl class="case-breakdown">
+          <div><dt>Challenge</dt><dd>Regrip needed real-time signals for sales activity and rules for warning, half-day, and absence decisions.</dd></div>
+          <div><dt>Approach</dt><dd>I built session tracking with Redis TTL. The design separates expiring presence from durable attendance decisions and uses a rules layer to interpret activity against a work schedule.</dd></div>
+          <div class="case-outcome"><dt>Outcome</dt><dd>The CRM exposed activity signals through notifications and operational dashboards.</dd></div>
+        </dl>
+        <footer class="card-footer"><a class="card-link" href="blog.html#ttl">Read the Redis TTL note</a></footer>
+      </article>
+    </section>
+  </main>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><div class="footer-links"><a class="footer-link" href="./activity.html">GitHub Activity</a> <a class="footer-link" href="./recommendations.html">Recommendations</a> <a class="footer-link" href="./api.html">Public API</a> <a class="footer-link" href="./uses.html">Uses</a></div></footer>
+</body>
+</html>

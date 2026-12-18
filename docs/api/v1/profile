@@ -1,0 +1,11 @@
+{
+  "version": "1",
+  "data": {
+    "name": "Ankit Kumar Khandelwal",
+    "role": "Backend engineer and project lead",
+    "location": "Udaipur, India",
+    "email": "ankitkhandelwal0003@gmail.com",
+    "github": "https://github.com/ankit-kumar-khandelwal",
+    "portfolio": "https://ankit.tracernest.info/"
+  }
+}

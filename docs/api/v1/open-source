@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "data": [
+    {
+      "name": "TracerNest Logger",
+      "repository": "https://github.com/ankit-kumar-khandelwal/tracernest-logger",
+      "package": "https://www.npmjs.com/package/tracernest-logger",
+      "stats": "data/tracernest.json"
+    },
+    {
+      "name": "TracerNest Benchmark",
+      "website": "https://tracernest.info/benchmarks.html"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "downloads": {
+    "total": {
+      "count": 10998,
+      "start": "2026-11-16",
+      "end": "2026-12-15"
+    },
+    "weekly": {
+      "count": 1637,
+      "start": "2026-12-09",
+      "end": "2026-12-15"
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-03",
+      "count": 8112
+    },
+    {
+      "date": "2026-12-04",
+      "count": 8887
+    },
+    {
+      "date": "2026-12-05",
+      "count": 9025
+    },
+    {
+      "date": "2026-12-06",
+      "count": 9052
+    },
+    {
+      "date": "2026-12-07",
+      "count": 9145
+    },
+    {
+      "date": "2026-12-08",
+      "count": 9361
+    },
+    {
+      "date": "2026-12-09",
+      "count": 9714
+    },
+    {
+      "date": "2026-12-10",
+      "count": 9781
+    },
+    {
+      "date": "2026-12-11",
+      "count": 10157
+    },
+    {
+      "date": "2026-12-12",
+      "count": 10308
+    },
+    {
+      "date": "2026-12-13",
+      "count": 10320
+    },
+    {
+      "date": "2026-12-14",
+      "count": 10549
+    },
+    {
+      "date": "2026-12-15",
+      "count": 10998
+    }
+  ],
+  "repository": {
+    "stars": 10,
+    "forks": 0,
+    "checked": "2026-12-17T12:15:18.094Z"
+  },
+  "release": {
+    "tag": "v2.1.10",
+    "title": "TracerNest Logger v2.1.10",
+    "date": "2026-12-16T06:17:24Z",
+    "notes": "## TracerNest Logger v2.1.10\n\nThis release has been synchronized from the original\npublished npm package.\n\n### Package Information\n\n| Property | Value |\n|---|---|\n| Package | tracernest-logger |\n| Version | 2.1.10 |\n| Original npm publication | 2026-12-16T06:15:50.967Z |\n| Distribution | npm and GitHub Packages |\n\n### Installation\n\nInstall from npm:\n\n```bash\nnpm install tracernest-logger@2.1.10\n```\n\nInstall from GitHub Packages:\n\n```bash\nnpm install @ankit-kumar-khandelwal/tracernest-logger@2.1.10\n```\n\nGitHub Packages requires registry configuration\nand appropriate authentication.\n\n### Release Artifact\n\nThe attached npm tarball is downloaded directly\nfrom the original public npm registry.\n\n### Resources\n\n- Website: https://tracernest.info\n- Benchmarks: https://tracernest.online\n- npm: https://www.npmjs.com/package/tracernest-logger/v/2.1.10\n- Repository: https://github.com/ankit-kumar-khandelwal/tracernest-logger\n\n---\n\nAutomatically synchronized from npm by GitHub Actions.\n"
+  },
+  "contributors": [
+    {
+      "login": "ankit-kumar-khandelwal",
+      "contributions": 98
+    },
+    {
+      "login": "vishalnawal",
+      "contributions": 10
+    },
+    {
+      "login": "dependabot[bot]",
+      "contributions": 10
+    }
+  ]
+}

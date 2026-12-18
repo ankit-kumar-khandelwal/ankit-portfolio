@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Child Care Platform · Ankit Kumar Khandelwal</title>
+  <meta name="description" content="Backend modernization for a Gulf-region booking and payments platform.">
+  <link rel="canonical" href="https://ankit.tracernest.info/work/child-care-platform/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="module" src="../../navigation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="../../" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="../../assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="../../assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="../../">Home</a>
+          <a href="../../work.html" aria-current="location">Work</a>
+          <a href="../../journey.html">Journey</a>
+          <details class="nav-engineering">
+            <summary>Engineering</summary>
+            <div class="nav-dropdown">
+              <a href="../../case-studies.html">Case Studies</a>
+              <a href="../../system-design.html">System Design</a>
+              <a href="../../blog.html">Blog</a>
+            </div>
+          </details>
+          <a href="../../open-source.html">Open Source</a>
+          <a href="../../#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="../../resume.html">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="../../assets/arrows.svg#arrow-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell engineering-page" id="main">
+    <p class="eyebrow"><span class="rule"></span> Selected work</p>
+    <h1>Child Care Platform<span>.</span></h1>
+    <p class="hero-intro">Backend modernization for a Gulf-region booking and payments platform.</p>
+    <div class="actions"><a class="button secondary" href="../../work.html">All projects</a> <a class="button secondary" href="../../case-studies.html">Engineering case studies</a></div>
+    <div class="tool-grid">
+      <section><h2>Problem statement</h2><p>Legacy JSON storage made booking, contract, pricing, and payment data harder to maintain and validate.</p></section>
+      <section><h2>Responsibilities</h2><p>I led backend delivery and owned migration work, data models, APIs, and payment workflows.</p></section>
+      <section><h2>System architecture</h2><p>Anonymized model: booking clients → REST APIs → relational booking and contract records → payment integration and reconciliation.</p></section>
+      <section><h2>Technology stack</h2><p>REST APIs, relational SQL storage, and Stripe integration alongside cash and point-of-sale workflows.</p></section>
+      <section><h2>Database design</h2><p>Illustrative entities: customers, bookings, contracts, and payment attempts. A booking can have several payment attempts and each attempt has its own status and external reference.</p></section>
+      <section><h2>Technical challenges</h2><p>Preserve relationships during a migration and represent card, cash, and point-of-sale transactions without losing their distinct operational states.</p></section>
+      <section><h2>Engineering decisions</h2><p>Move core records to relational storage and track transaction state as its own domain concern.</p></section>
+      <section><h2>Security measures</h2><p>Secure handling of payment responses was part of the work. The anonymized design illustrates provider verification and server-side authorization.</p></section>
+      <section><h2>Measurable outcomes</h2><p>The existing career record reports more than one million migrated records and a production system supporting more than AED 100,000 per month.</p></section>
+    </div>
+
+  </main>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><div class="footer-links"><a class="footer-link" href="../../activity.html">GitHub Activity</a> <a class="footer-link" href="../../recommendations.html">Recommendations</a> <a class="footer-link" href="../../api.html">Public API</a> <a class="footer-link" href="../../uses.html">Uses</a></div></footer>
+</body>
+</html>

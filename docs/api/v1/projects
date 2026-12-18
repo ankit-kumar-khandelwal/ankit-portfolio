@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "data": [
+    {
+      "slug": "tracernest",
+      "name": "TracerNest Logger",
+      "summary": "Self-hosted observability for Node.js services and other runtimes.",
+      "path": "work/tracernest/"
+    },
+    {
+      "slug": "child-care-platform",
+      "name": "Child Care Platform",
+      "summary": "Backend modernization for a Gulf-region booking and payments platform.",
+      "path": "work/child-care-platform/"
+    },
+    {
+      "slug": "community-platform",
+      "name": "Sindhi Community Platform",
+      "summary": "Backend services for a social platform serving the Sindhi community.",
+      "path": "work/community-platform/"
+    },
+    {
+      "slug": "ai-learning-platform",
+      "name": "AI Based Learning Platform",
+      "summary": "Automated optical mark recognition and live exam reporting.",
+      "path": "work/ai-learning-platform/"
+    },
+    {
+      "slug": "docucraft-studio",
+      "name": "DocuCraft Studio",
+      "summary": "Project documentation and API regression testing in one workspace.",
+      "path": "work/docucraft-studio/"
+    }
+  ]
+}

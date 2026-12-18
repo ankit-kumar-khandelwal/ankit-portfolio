@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 7 * * *'
 
 permissions:
   contents: read
@@ -29,7 +31,41 @@ jobs:
           PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           test -n "$PAGES_BASE_URL"
-          sed -i "s#https://ankit\.tracernest\.info/#${PAGES_BASE_URL%/}/#g" docs/*.html docs/robots.txt docs/sitemap.xml
+          find docs -name '*.html' -exec sed -i "s#https://ankit\.tracernest\.info/#${PAGES_BASE_URL%/}/#g" {} +
+          sed -i "s#https://ankit\.tracernest\.info/#${PAGES_BASE_URL%/}/#g" docs/robots.txt docs/sitemap.xml docs/api/v1/profile
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Restore latest public statistics
+        uses: actions/cache@v4
+        with:
+          path: |
+            docs/data/tracernest.json
+            docs/data/activity.json
+          key: portfolio-stats-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: portfolio-stats-v1-
+      - name: Refresh TracerNest statistics and GitHub activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if ! npm run refresh-stats; then
+            echo "::warning::Some statistics could not be refreshed. Saved values will be published with their reporting dates."
+          fi
+      - name: Configure live request demo
+        env:
+          PORTFOLIO_DEMO_ORIGIN: ${{ vars.PORTFOLIO_DEMO_ORIGIN }}
+        run: |
+          node --input-type=module <<'JS'
+          import { writeFileSync } from 'node:fs';
+          const configured = process.env.PORTFOLIO_DEMO_ORIGIN;
+          if (configured) {
+            const url = new URL(configured);
+            if (url.protocol !== 'https:' || url.origin !== configured.replace(/\/$/, '')) {
+              throw new Error('PORTFOLIO_DEMO_ORIGIN must be an HTTPS origin without a path.');
+            }
+            writeFileSync('docs/data/demo.json', JSON.stringify({ origin: url.origin }) + '\n');
+          }
+          JS
       - name: Bundle Three.js
         run: |
           npm pack three@0.170.0 --pack-destination "$RUNNER_TEMP"

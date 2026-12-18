@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sindhi Community Platform · Ankit Kumar Khandelwal</title>
+  <meta name="description" content="Backend services for a social platform serving the Sindhi community.">
+  <link rel="canonical" href="https://ankit.tracernest.info/work/community-platform/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="module" src="../../navigation.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="../../" aria-label="Ankit Kumar Khandelwal, home"><span class="brand-mark" aria-hidden="true">AK</span><span class="brand-name">Ankit Kumar Khandelwal</span></a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" hidden>
+        <svg class="nav-menu-icon" aria-hidden="true" focusable="false"><use href="../../assets/navigation-icons.svg#menu"/></svg>
+        <svg class="nav-close-icon" aria-hidden="true" focusable="false"><use href="../../assets/navigation-icons.svg#close"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="primary-navigation" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="../../">Home</a>
+          <a href="../../work.html" aria-current="location">Work</a>
+          <a href="../../journey.html">Journey</a>
+          <details class="nav-engineering">
+            <summary>Engineering</summary>
+            <div class="nav-dropdown">
+              <a href="../../case-studies.html">Case Studies</a>
+              <a href="../../system-design.html">System Design</a>
+              <a href="../../blog.html">Blog</a>
+            </div>
+          </details>
+          <a href="../../open-source.html">Open Source</a>
+          <a href="../../#contact">Contact</a>
+        </div>
+        <a class="header-resume" href="../../resume.html">R&eacute;sum&eacute; <svg class="inline-arrow" aria-hidden="true" focusable="false"><use href="../../assets/arrows.svg#arrow-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell engineering-page" id="main">
+    <p class="eyebrow"><span class="rule"></span> Selected work</p>
+    <h1>Sindhi Community Platform<span>.</span></h1>
+    <p class="hero-intro">Backend services for a social platform serving the Sindhi community.</p>
+    <div class="actions"><a class="button secondary" href="../../work.html">All projects</a> <a class="button secondary" href="../../case-studies.html">Engineering case studies</a></div>
+    <div class="tool-grid">
+      <section><h2>Problem statement</h2><p>Support member networking, publishing, organization workflows, and marketplace features in one platform.</p></section>
+      <section><h2>Responsibilities</h2><p>I led backend delivery and worked directly with clients on requirements and technical design.</p></section>
+      <section><h2>System architecture</h2><p>Anonymized model: member client → authenticated API → profile, content, organization, and marketplace modules → shared persistence.</p></section>
+      <section><h2>Technology stack</h2><p>The public project record documents backend APIs and granular permissions. The portfolio lists Node.js, TypeScript, and SQL as core skills.</p></section>
+      <section><h2>Database design</h2><p>Illustrative entities: members, connection edges, posts, organizations, memberships, and listings. Memberships associate people with organizations and scoped roles.</p></section>
+      <section><h2>Technical challenges</h2><p>Keep personal actions, organization actions, and platform privileges distinct as the feature set grows.</p></section>
+      <section><h2>Engineering decisions</h2><p>Represent permissions at the feature and action level so separate workflows can reuse the same authorization model.</p></section>
+      <section><h2>Security measures</h2><p>Granular permissions were part of delivery. The design example checks both the action and the resource scope at the API boundary.</p></section>
+      <section><h2>Measurable outcomes</h2><p>Delivered backend coverage across six documented areas: profiles, connections, content, organizations, marketplace, and permissions.</p></section>
+    </div>
+
+  </main>
+  <footer class="shell footer"><span>© Ankit Kumar Khandelwal</span><div class="footer-links"><a class="footer-link" href="../../activity.html">GitHub Activity</a> <a class="footer-link" href="../../recommendations.html">Recommendations</a> <a class="footer-link" href="../../api.html">Public API</a> <a class="footer-link" href="../../uses.html">Uses</a></div></footer>
+</body>
+</html>
