@@ -48,7 +48,7 @@ Regrip India gave me ownership of tools that served developers and a sales team.
 
 - Built Authentimate, an MVP for certificate generation, with React, Node.js, and MongoDB.
 - Served more than 50 beta users and reduced manual processing by 80%. Work with shadcn/ui reduced bundle size by 35% and shortened load times by 40%.
-- Received a letter of recommendation from Sourabh Purbia, CEO of Creative Upaay.
+- Received a [letter of recommendation](https://drive.google.com/file/d/1e84ZaqXmILqXeKwq7HAvurBLaGA11cyO/view?usp=sharing) from Sourabh Purbia, CEO of Creative Upaay.
 
 ## Education, recognition, and languages
 
@@ -57,7 +57,7 @@ Regrip India gave me ownership of tools that served developers and a sales team.
 - **Class X**, Rajasthan Board, English medium, 85%.
 - **Delivery Excellence Award**, WEBaniX Solutions, for technical delivery and project contribution.
 - **Best Intern of the Month**, WEBaniX Solutions.
-- **Letter of recommendation**, Creative Upaay.
+- **[Letter of recommendation](https://drive.google.com/file/d/1e84ZaqXmILqXeKwq7HAvurBLaGA11cyO/view?usp=sharing)**, Creative Upaay.
 - **CTAE Case Study Competition**, winner.
 - **INAE Youth Conclave case study competition**, IIT Jodhpur, semifinalist.
 - **Languages** include English and Hindi.
@@ -70,7 +70,7 @@ Regrip India gave me ownership of tools that served developers and a sales team.
 | Data | MySQL, MongoDB, PostgreSQL, SQL Server, SQLite, Sequelize ORM, Redis, relational design, migration |
 | Architecture | System design, software architecture, API design, RBAC, authentication, authorization, JWT, OAuth 2.0, OTP |
 | Integrations | Stripe, Cashfree, PayU, Firebase, Socket.IO, MQTT, Google Maps API, AWS |
-| Frontend and mobile project work | React, shadcn/ui, Flutter |
+| Frontend | React, shadcn/ui |
 | Engineering tools | Git, GitHub, Postman, Jest, CLI development, Nginx, cPanel, Inno Setup, Errsole |
 
 See [project details](projects.md) and [source notes](sources.md).
